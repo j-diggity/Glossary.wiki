@@ -26,9 +26,8 @@ DHCP: Dynamic Host Configuration Protocol.  This is a system for allowing a netw
 
 Physical Components: Cables and hardware that are connected into a network.
 
-Logical Topology:The architecture of the communication mechanism in a network.
+Logical Topology:The architecture of the communication mechanism in a 
 
-: Open Systems Interconnection MOdel (Layers)
-
+[OSI Layers](https://github.com/j-diggity/Glossary/wiki/OSI-Layers)Open Systems Interconnection MOdel (Layers)
 
 
