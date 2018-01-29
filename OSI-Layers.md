@@ -9,3 +9,5 @@ Layer 2:Datalink
 Layer 1: Physical
 
 MNEMONIC: **A**ll **P**eople **S**leeping **T**hrough **N**etworking **D**on't **P**ass
+
+Layer 1 - Physical Layer: 
