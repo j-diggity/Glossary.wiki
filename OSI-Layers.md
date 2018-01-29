@@ -8,4 +8,4 @@ Layer 3: Network
 Layer 2:Datalink
 Layer 1: Physical
 
-MNEMONIC: All People Sleeping Through Networking Don't **P**ass
+MNEMONIC: **A**ll **P**eople **S**leeping **T**hrough **N**etworking **D**on't **P**ass
