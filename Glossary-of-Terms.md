@@ -28,7 +28,7 @@ Physical Components: Cables and hardware that are connected into a network.
 
 Logical Topology:The architecture of the communication mechanism in a network.
 
-OSI Model: Open Systems Interconnection MOdel (Layers)
+: Open Systems Interconnection MOdel (Layers)
 
 
 
